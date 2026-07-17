@@ -1,0 +1,57 @@
+# Build outputs
+/build*/
+/cmake-build-*/
+out/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+*.a
+*.la
+*.lai
+*.so
+*.dll
+*.dylib
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# CubeMX temp
+.mxproject
+*.backup
+*.orig
+
+# IAR EWARM (not our toolchain)
+EWARM/
+
+# CMSIS unused components (DSP, NN, RTOS, docs)
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+Drivers/CMSIS/docs/
+
+# Debug / trace
+JLinkLog.txt
+*.jlink
+openocd.log
+
+# Binary docs
+*.docx
